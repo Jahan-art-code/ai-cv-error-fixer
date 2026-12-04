@@ -502,14 +502,14 @@ def render_category_bars(result: analyzer.AnalysisResult) -> None:
         color = score_color(value)
         bars.append(
             f"""
-            <div>
-                <div class="bar-head">
-                    <span>{html.escape(category)} <span class="pct">· {int(weight * 100)}% weight</span></span>
-                    <span class="pct">{value}/100</span>
-                </div>
-                <div class="bar-track"><div class="bar-fill" style="width:{value}%;background:{color}"></div></div>
-            </div>
-            """
+<div>
+<div class="bar-head">
+<span>{category} <span class="pct">· {int(weight * 100)}% weight</span></span>
+<span class="pct">{value}/100</span>
+</div>
+<div class="bar-track"><div class="bar-fill" style="width:{value}%;background:{color}"></div></div>
+</div>
+"""
         )
     st.markdown(
         f"""
